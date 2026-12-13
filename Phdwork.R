@@ -16,11 +16,11 @@ year=potatocl$Year
 Zone=potatocl$Zone
 claimpotato=potatocl$Claim
 nbenpotato=potatocl$nben
-boxplot(claimpotato~Zone,main="Claim amount in Cr. of Potato crop over the period 2020 to 2023",ylim=c(0,250),col=c("skyblue","blue","violet"),horizontal = TRUE)
-bppotatocl_info=boxplot(claimpotato~Zone,main="Claim amount in Cr. of Potato crop over the period 2020 to 2023",ylim=c(0,250),col=c("skyblue","blue","violet"),horizontal = TRUE)
+boxplot(claimpotato~Zone,main="Claim amount in Cr. of Potato crop over the period 2020 to 2023",ylim=c(0,250),col=c("green","orange","yellow"),horizontal = TRUE)
+bppotatocl_info=boxplot(claimpotato~Zone,main="Claim amount in Cr. of Potato crop over the period 2020 to 2023",ylim=c(0,250),col=c("green","orange","yellow"),horizontal = TRUE)
 print(bppotatocl_info$stats)
-boxplot(nbenpotato~Zone,main="Number of beneficiaries in Lakh of Potato crop over the period 2020 to 2023",ylim=c(0,3),col=c("lightgreen","red","lightyellow"),horizontal = TRUE)
-bppotatoben_info=boxplot(nbenpotato~Zone,main="Number of beneficiaries in Lakh of Potato crop over the period 2020 to 2023",ylim=c(0,3),col=c("lightgreen","red","lightyellow"),horizontal = TRUE)
+boxplot(nbenpotato~Zone,main="Number of beneficiaries in Lakh of Potato crop over the period 2020 to 2023",ylim=c(0,3),col=c("seagreen","purple","pink"),horizontal = TRUE)
+bppotatoben_info=boxplot(nbenpotato~Zone,main="Number of beneficiaries in Lakh of Potato crop over the period 2020 to 2023",ylim=c(0,3),col=c("seagreen","purple","pink"),horizontal = TRUE)
 print(bppotatoben_info$stats)
 wheatcl=read.csv("C:/Documents/Wheatclaim.csv",header=TRUE)
 wheatcl
@@ -28,11 +28,11 @@ year=wheatcl$Year
 Zone=wheatcl$Zone
 claimwheat=wheatcl$Claim
 nbenwheat=wheatcl$nben
-boxplot(claimwheat~Zone,main="Claim amount in Cr. of Wheat crop over the period 2020 to 2023",ylim=c(0,6),col=c("grey","brown","lavender"),horizontal = TRUE)
-bpwheatcl_info=boxplot(claimwheat~Zone,main="Claim amount in Cr. of Wheat crop over the period 2020 to 2023",ylim=c(0,6),col=c("grey","brown","lavender"),horizontal = TRUE)
+boxplot(claimwheat~Zone,main="Claim amount in Cr. of Wheat crop over the period 2020 to 2023",ylim=c(0,6),col=c("green","orange","yellow"),horizontal = TRUE)
+bpwheatcl_info=boxplot(claimwheat~Zone,main="Claim amount in Cr. of Wheat crop over the period 2020 to 2023",ylim=c(0,6),col=c("green","orange","yellow"),horizontal = TRUE)
 print(bpwheatcl_info$stats)
-boxplot(nbenwheat~Zone,main="Number of beneficiaries in Lakh of Wheat crop over the period 2020 to 2023",ylim=c(0,0.5),col=c("gold","lightblue","darkgreen"),horizontal = TRUE)
-bpwheatben_info=boxplot(nbenwheat~Zone,main="Number of beneficiaries in Lakh of Wheat crop over the period 2020 to 2023",ylim=c(0,0.5),col=c("gold","lightblue","darkgreen"),horizontal = TRUE)
+boxplot(nbenwheat~Zone,main="Number of beneficiaries in Lakh of Wheat crop over the period 2020 to 2023",ylim=c(0,0.5),col=c("seagreen","purple","pink"),horizontal = TRUE)
+bpwheatben_info=boxplot(nbenwheat~Zone,main="Number of beneficiaries in Lakh of Wheat crop over the period 2020 to 2023",ylim=c(0,0.5),col=c("seagreen","purple","pink"),horizontal = TRUE)
 print(bpwheatben_info$stats)
 mustardcl=read.csv("C:/Documents/Mustardclaim.csv",header=TRUE)
 mustardcl
@@ -40,9 +40,9 @@ year=mustardcl$Year
 Zone=mustardcl$Zone
 claimmustard=mustardcl$Claim
 nbenmustard=mustardcl$nben
-boxplot(claimmustard~Zone,main="Claim amount in Cr. of Mustard crop over the period 2020 to 2023",ylim=c(0,50),col=c("white","red","seagreen"),horizontal = TRUE)
-bpmustardcl_info=boxplot(claimmustard~Zone,main="Claim amount in Cr. of Mustard crop over the period 2020 to 2023",ylim=c(0,50),col=c("white","red","seagreen"),horizontal = TRUE)
+boxplot(claimmustard~Zone,main="Claim amount in Cr. of Mustard crop over the period 2020 to 2023",ylim=c(0,50),col=c("green","orange","yellow"),horizontal = TRUE)
+bpmustardcl_info=boxplot(claimmustard~Zone,main="Claim amount in Cr. of Mustard crop over the period 2020 to 2023",ylim=c(0,50),col=c("green","orange","yellow"),horizontal = TRUE)
 print(bpmustardcl_info$stats)
-boxplot(nbenmustard~Zone,main="Number of beneficiaries in Lakh of Mustard crop over the period 2020 to 2023",ylim=c(0,3),col=c("ivory","yellow","gold"),horizontal = TRUE)
-bpmustardben_info=boxplot(nbenmustard~Zone,main="Number of beneficiaries in Lakh of Mustard crop over the period 2020 to 2023",ylim=c(0,3),col=c("ivory","yellow","gold"),horizontal = TRUE)
+boxplot(nbenmustard~Zone,main="Number of beneficiaries in Lakh of Mustard crop over the period 2020 to 2023",ylim=c(0,3),col=c("seagreen","purple","pink"),horizontal = TRUE)
+bpmustardben_info=boxplot(nbenmustard~Zone,main="Number of beneficiaries in Lakh of Mustard crop over the period 2020 to 2023",ylim=c(0,3),col=c("seagreen","purple","pink"),horizontal = TRUE)
 print(bpmustardben_info$stats)
